@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Update the architect orb to v10.21.0, so the nancy scan checks only the modules the packages use.
+- Update `golang.org/x/net` to v0.64.0, in the `replace` directive too, to fix known vulnerabilities. This needs Go 1.26.
+
 ## [1.1.2] - 2025-02-20
 
 - Dependency updates
